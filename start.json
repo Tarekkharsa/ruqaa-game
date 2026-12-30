@@ -1,0 +1,586 @@
+{
+ "made": "2026-12-29",
+ "note": "economy: 50 + 5 x growth in percent - 20 x log10(price rise / 2); this year, not wealth; only where both figures are there. stability: the World Bank score as it is. military: spending on a log scale, 0.5 billion dollars = 0, the largest = 100. Friends and heading: not counted yet.",
+ "countries": {
+  "USA": {
+   "growth": {
+    "v": 2.3,
+    "year": 2026,
+    "from": "IMF NGDP_RPCH"
+   },
+   "prices": {
+    "v": 3.6,
+    "year": 2026,
+    "from": "IMF PCPIPCH"
+   },
+   "army": {
+    "v": 954.4,
+    "year": 2025,
+    "from": "World Bank MS.MIL.XPND.CD"
+   },
+   "economy": 56,
+   "firm": {
+    "v": 60.3,
+    "year": 2025,
+    "from": "World Bank GOV_WGI_PV.SC"
+   },
+   "stability": 60,
+   "military": 99
+  },
+  "CHN": {
+   "growth": {
+    "v": 4.5,
+    "year": 2026,
+    "from": "IMF NGDP_RPCH"
+   },
+   "prices": {
+    "v": 1,
+    "year": 2026,
+    "from": "IMF PCPIPCH"
+   },
+   "army": {
+    "v": 335.5,
+    "year": 2025,
+    "from": "World Bank MS.MIL.XPND.CD"
+   },
+   "economy": 73,
+   "firm": {
+    "v": 66,
+    "year": 2025,
+    "from": "World Bank GOV_WGI_PV.SC"
+   },
+   "stability": 66,
+   "military": 86
+  },
+  "RUS": {
+   "growth": {
+    "v": 0.9,
+    "year": 2026,
+    "from": "IMF NGDP_RPCH"
+   },
+   "prices": {
+    "v": 6.1,
+    "year": 2026,
+    "from": "IMF PCPIPCH"
+   },
+   "army": {
+    "v": 190.4,
+    "year": 2025,
+    "from": "World Bank MS.MIL.XPND.CD"
+   },
+   "economy": 45,
+   "firm": {
+    "v": 49,
+    "year": 2025,
+    "from": "World Bank GOV_WGI_PV.SC"
+   },
+   "stability": 49,
+   "military": 79
+  },
+  "IRN": {
+   "growth": {
+    "v": -7.6,
+    "year": 2026,
+    "from": "IMF NGDP_RPCH"
+   },
+   "prices": {
+    "v": 78.6,
+    "year": 2026,
+    "from": "IMF PCPIPCH"
+   },
+   "army": {
+    "v": 7.4,
+    "year": 2025,
+    "from": "World Bank MS.MIL.XPND.CD"
+   },
+   "economy": 1,
+   "firm": {
+    "v": 36,
+    "year": 2025,
+    "from": "World Bank GOV_WGI_PV.SC"
+   },
+   "stability": 36,
+   "military": 36
+  },
+  "ISR": {
+   "growth": {
+    "v": 4.5,
+    "year": 2026,
+    "from": "IMF NGDP_RPCH"
+   },
+   "prices": {
+    "v": 1.8,
+    "year": 2026,
+    "from": "IMF PCPIPCH"
+   },
+   "army": {
+    "v": 48.3,
+    "year": 2025,
+    "from": "World Bank MS.MIL.XPND.CD"
+   },
+   "economy": 73,
+   "firm": {
+    "v": 49.6,
+    "year": 2025,
+    "from": "World Bank GOV_WGI_PV.SC"
+   },
+   "stability": 50,
+   "military": 60
+  },
+  "SAU": {
+   "growth": {
+    "v": -3.3,
+    "year": 2026,
+    "from": "IMF NGDP_RPCH"
+   },
+   "prices": {
+    "v": 1.9,
+    "year": 2026,
+    "from": "IMF PCPIPCH"
+   },
+   "army": {
+    "v": 83.2,
+    "year": 2025,
+    "from": "World Bank MS.MIL.XPND.CD"
+   },
+   "economy": 34,
+   "firm": {
+    "v": 65.9,
+    "year": 2025,
+    "from": "World Bank GOV_WGI_PV.SC"
+   },
+   "stability": 66,
+   "military": 68
+  },
+  "ARE": {
+   "growth": {
+    "v": -3.9,
+    "year": 2026,
+    "from": "IMF NGDP_RPCH"
+   },
+   "prices": {
+    "v": 4.5,
+    "year": 2026,
+    "from": "IMF PCPIPCH"
+   },
+   "economy": 23,
+   "firm": {
+    "v": 80.1,
+    "year": 2025,
+    "from": "World Bank GOV_WGI_PV.SC"
+   },
+   "stability": 80
+  },
+  "QAT": {
+   "growth": {
+    "v": -15.6,
+    "year": 2026,
+    "from": "IMF NGDP_RPCH"
+   },
+   "prices": {
+    "v": 3.6,
+    "year": 2026,
+    "from": "IMF PCPIPCH"
+   },
+   "army": {
+    "v": 15.4,
+    "year": 2022,
+    "from": "World Bank MS.MIL.XPND.CD"
+   },
+   "economy": 1,
+   "firm": {
+    "v": 83.9,
+    "year": 2025,
+    "from": "World Bank GOV_WGI_PV.SC"
+   },
+   "stability": 84,
+   "military": 45
+  },
+  "KWT": {
+   "growth": {
+    "v": -16.7,
+    "year": 2026,
+    "from": "IMF NGDP_RPCH"
+   },
+   "prices": {
+    "v": 2.2,
+    "year": 2026,
+    "from": "IMF PCPIPCH"
+   },
+   "army": {
+    "v": 8.1,
+    "year": 2025,
+    "from": "World Bank MS.MIL.XPND.CD"
+   },
+   "economy": 1,
+   "firm": {
+    "v": 73,
+    "year": 2025,
+    "from": "World Bank GOV_WGI_PV.SC"
+   },
+   "stability": 73,
+   "military": 37
+  },
+  "TUR": {
+   "growth": {
+    "v": 2.7,
+    "year": 2026,
+    "from": "IMF NGDP_RPCH"
+   },
+   "prices": {
+    "v": 31.2,
+    "year": 2026,
+    "from": "IMF PCPIPCH"
+   },
+   "army": {
+    "v": 30,
+    "year": 2025,
+    "from": "World Bank MS.MIL.XPND.CD"
+   },
+   "economy": 40,
+   "firm": {
+    "v": 50.2,
+    "year": 2025,
+    "from": "World Bank GOV_WGI_PV.SC"
+   },
+   "stability": 50,
+   "military": 54
+  },
+  "EGY": {
+   "growth": {
+    "v": 5.1,
+    "year": 2026,
+    "from": "IMF NGDP_RPCH"
+   },
+   "prices": {
+    "v": 13.3,
+    "year": 2026,
+    "from": "IMF PCPIPCH"
+   },
+   "army": {
+    "v": 2.5,
+    "year": 2025,
+    "from": "World Bank MS.MIL.XPND.CD"
+   },
+   "economy": 59,
+   "firm": {
+    "v": 50,
+    "year": 2025,
+    "from": "World Bank GOV_WGI_PV.SC"
+   },
+   "stability": 50,
+   "military": 21
+  },
+  "UKR": {
+   "growth": {
+    "v": 1,
+    "year": 2026,
+    "from": "IMF NGDP_RPCH"
+   },
+   "prices": {
+    "v": 8.9,
+    "year": 2026,
+    "from": "IMF PCPIPCH"
+   },
+   "army": {
+    "v": 84.1,
+    "year": 2025,
+    "from": "World Bank MS.MIL.XPND.CD"
+   },
+   "economy": 42,
+   "firm": {
+    "v": 59.8,
+    "year": 2025,
+    "from": "World Bank GOV_WGI_PV.SC"
+   },
+   "stability": 60,
+   "military": 68
+  },
+  "EUU": {
+   "growth": {
+    "v": 1.4,
+    "year": 2026,
+    "from": "IMF NGDP_RPCH"
+   },
+   "prices": {
+    "v": 3.1,
+    "year": 2026,
+    "from": "IMF PCPIPCH"
+   },
+   "army": {
+    "v": 460.6,
+    "year": 2025,
+    "from": "World Bank MS.MIL.XPND.CD"
+   },
+   "economy": 53,
+   "military": 90
+  },
+  "GBR": {
+   "growth": {
+    "v": 1.3,
+    "year": 2026,
+    "from": "IMF NGDP_RPCH"
+   },
+   "prices": {
+    "v": 3.3,
+    "year": 2026,
+    "from": "IMF PCPIPCH"
+   },
+   "army": {
+    "v": 89,
+    "year": 2025,
+    "from": "World Bank MS.MIL.XPND.CD"
+   },
+   "economy": 52,
+   "firm": {
+    "v": 70.7,
+    "year": 2025,
+    "from": "World Bank GOV_WGI_PV.SC"
+   },
+   "stability": 71,
+   "military": 69
+  },
+  "IND": {
+   "growth": {
+    "v": 7,
+    "year": 2026,
+    "from": "IMF NGDP_RPCH"
+   },
+   "prices": {
+    "v": 5,
+    "year": 2026,
+    "from": "IMF PCPIPCH"
+   },
+   "army": {
+    "v": 92.1,
+    "year": 2025,
+    "from": "World Bank MS.MIL.XPND.CD"
+   },
+   "economy": 77,
+   "firm": {
+    "v": 55,
+    "year": 2025,
+    "from": "World Bank GOV_WGI_PV.SC"
+   },
+   "stability": 55,
+   "military": 69
+  },
+  "JPN": {
+   "growth": {
+    "v": 0.7,
+    "year": 2026,
+    "from": "IMF NGDP_RPCH"
+   },
+   "prices": {
+    "v": 2,
+    "year": 2026,
+    "from": "IMF PCPIPCH"
+   },
+   "army": {
+    "v": 62.2,
+    "year": 2025,
+    "from": "World Bank MS.MIL.XPND.CD"
+   },
+   "economy": 54,
+   "firm": {
+    "v": 87.7,
+    "year": 2025,
+    "from": "World Bank GOV_WGI_PV.SC"
+   },
+   "stability": 88,
+   "military": 64
+  },
+  "KOR": {
+   "growth": {
+    "v": 3.3,
+    "year": 2026,
+    "from": "IMF NGDP_RPCH"
+   },
+   "prices": {
+    "v": 2.7,
+    "year": 2026,
+    "from": "IMF PCPIPCH"
+   },
+   "army": {
+    "v": 47.8,
+    "year": 2025,
+    "from": "World Bank MS.MIL.XPND.CD"
+   },
+   "economy": 64,
+   "firm": {
+    "v": 81.7,
+    "year": 2025,
+    "from": "World Bank GOV_WGI_PV.SC"
+   },
+   "stability": 82,
+   "military": 60
+  },
+  "PRK": {
+   "firm": {
+    "v": 67.1,
+    "year": 2025,
+    "from": "World Bank GOV_WGI_PV.SC"
+   },
+   "stability": 67
+  },
+  "CUB": {
+   "growth": {
+    "v": -1.06173273220524,
+    "year": 2024,
+    "from": "World Bank NY.GDP.MKTP.KD.ZG"
+   },
+   "firm": {
+    "v": 71,
+    "year": 2025,
+    "from": "World Bank GOV_WGI_PV.SC"
+   },
+   "stability": 71
+  },
+  "VEN": {
+   "growth": {
+    "v": 5,
+    "year": 2026,
+    "from": "IMF NGDP_RPCH"
+   },
+   "prices": {
+    "v": 467.9,
+    "year": 2026,
+    "from": "IMF PCPIPCH"
+   },
+   "economy": 28,
+   "firm": {
+    "v": 39.2,
+    "year": 2025,
+    "from": "World Bank GOV_WGI_PV.SC"
+   },
+   "stability": 39
+  },
+  "TWN": {
+   "growth": {
+    "v": 10.7,
+    "year": 2026,
+    "from": "IMF NGDP_RPCH"
+   },
+   "prices": {
+    "v": 2,
+    "year": 2026,
+    "from": "IMF PCPIPCH"
+   },
+   "economy": 99
+  },
+  "LBN": {
+   "growth": {
+    "v": 4.22420002840735,
+    "year": 2025,
+    "from": "World Bank NY.GDP.MKTP.KD.ZG"
+   },
+   "army": {
+    "v": 0.8,
+    "year": 2025,
+    "from": "World Bank MS.MIL.XPND.CD"
+   },
+   "firm": {
+    "v": 43.4,
+    "year": 2025,
+    "from": "World Bank GOV_WGI_PV.SC"
+   },
+   "stability": 43,
+   "military": 7
+  },
+  "SYR": {
+   "growth": {
+    "v": -0.202472898404949,
+    "year": 2022,
+    "from": "World Bank NY.GDP.MKTP.KD.ZG"
+   },
+   "firm": {
+    "v": 25,
+    "year": 2025,
+    "from": "World Bank GOV_WGI_PV.SC"
+   },
+   "stability": 25
+  },
+  "IRQ": {
+   "growth": {
+    "v": -16,
+    "year": 2026,
+    "from": "IMF NGDP_RPCH"
+   },
+   "prices": {
+    "v": 3.5,
+    "year": 2026,
+    "from": "IMF PCPIPCH"
+   },
+   "army": {
+    "v": 6.4,
+    "year": 2025,
+    "from": "World Bank MS.MIL.XPND.CD"
+   },
+   "economy": 1,
+   "firm": {
+    "v": 32.9,
+    "year": 2025,
+    "from": "World Bank GOV_WGI_PV.SC"
+   },
+   "stability": 33,
+   "military": 34
+  },
+  "YEM": {
+   "growth": {
+    "v": -1.5,
+    "year": 2026,
+    "from": "IMF NGDP_RPCH"
+   },
+   "prices": {
+    "v": 5,
+    "year": 2026,
+    "from": "IMF PCPIPCH"
+   },
+   "economy": 35,
+   "firm": {
+    "v": 21.7,
+    "year": 2025,
+    "from": "World Bank GOV_WGI_PV.SC"
+   },
+   "stability": 22
+  },
+  "OMN": {
+   "growth": {
+    "v": 4.1,
+    "year": 2026,
+    "from": "IMF NGDP_RPCH"
+   },
+   "prices": {
+    "v": 3.2,
+    "year": 2026,
+    "from": "IMF PCPIPCH"
+   },
+   "army": {
+    "v": 6,
+    "year": 2025,
+    "from": "World Bank MS.MIL.XPND.CD"
+   },
+   "economy": 66,
+   "firm": {
+    "v": 76,
+    "year": 2025,
+    "from": "World Bank GOV_WGI_PV.SC"
+   },
+   "stability": 76,
+   "military": 33
+  },
+  "PSE": {
+   "growth": {
+    "v": 4.34444072337577,
+    "year": 2025,
+    "from": "World Bank NY.GDP.MKTP.KD.ZG"
+   },
+   "firm": {
+    "v": 32.1,
+    "year": 2025,
+    "from": "World Bank GOV_WGI_PV.SC"
+   },
+   "stability": 32
+  }
+ }
+}

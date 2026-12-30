@@ -1,0 +1,450 @@
+{
+  "note": "Starting guesses by Claude on 2026-12-29. They are there to be beaten. speed: news = moves with the day; slow = long lines, asked again once a month. 'before' is how often it happened in the past; cases overlap, so it is a starting point, not a chance.",
+  "predictions": [
+    {
+      "id": "cuba-again", "topic": "war",
+      "p": 45,
+      "ends": "2027-01-31",
+      "en": "The US strikes Cuba again",
+      "ar": "تضرب أمريكا كوبا مرة أخرى",
+      "rule": "A new US strike on Cuban territory after 2026-12-29, confirmed by Washington or by two news agencies.",
+      "rule_ar": "ضربة أمريكية جديدة على أرض كوبا بعد 29 ديسمبر 2026، تؤكدها واشنطن أو وكالتا أنباء.",
+      "countries": [
+        "USA",
+        "CUB"
+      ],
+      "because": [
+        "interest"
+      ],
+      "speed": "news"
+    },
+    {
+      "id": "cuba-troops", "topic": "war",
+      "p": 10,
+      "ends": "2027-06-30",
+      "en": "US ground troops fight on Cuban soil",
+      "ar": "تقاتل قوات برية أمريكية على أرض كوبا",
+      "rule": "Outside Guantanamo Bay, confirmed by Washington or by two news agencies. A raid of under 24 hours counts.",
+      "rule_ar": "خارج خليج غوانتانامو، بتأكيد واشنطن أو وكالتي أنباء. وتُحتسب الغارة وإن دامت أقل من 24 ساعة.",
+      "countries": [
+        "USA",
+        "CUB"
+      ],
+      "because": [
+        "interest"
+      ],
+      "before": {
+        "percent": 5,
+        "cases": 3,
+        "of": 66,
+        "en": "Times the US used force against a state and it became a war, 1946 to 2014",
+        "ar": "مرات استخدمت فيها أمريكا القوة ضد دولة وتحولت إلى حرب، من 1946 إلى 2014"
+      },
+      "speed": "news"
+    },
+    {
+      "id": "cuba-leader", "topic": "power",
+      "p": 20,
+      "ends": "2027-06-30",
+      "en": "Díaz-Canel no longer leads Cuba",
+      "ar": "دياز كانيل لم يعد يقود كوبا",
+      "rule": "He has left the presidency, for any reason.",
+      "rule_ar": "أن يكون قد ترك الرئاسة لأي سبب.",
+      "countries": [
+        "CUB"
+      ],
+      "because": [
+        "interest"
+      ],
+      "speed": "news"
+    },
+    {
+      "id": "hormuz-half", "topic": "war",
+      "p": 35,
+      "ends": "2027-06-30",
+      "en": "Ships cross Hormuz at half the pre-war rate",
+      "ar": "تعبر السفن هرمز بنصف معدل ما قبل الحرب",
+      "rule": "A named shipping tracker reports a 7-day average of at least 50% of pre-war transits.",
+      "rule_ar": "أن تعلن جهة معروفة لتتبع السفن أن متوسط العبور في 7 أيام بلغ 50% على الأقل من عبور ما قبل الحرب.",
+      "countries": [
+        "IRN",
+        "SAU",
+        "ARE",
+        "QAT",
+        "KWT"
+      ],
+      "because": [
+        "interest"
+      ],
+      "speed": "news"
+    },
+    {
+      "id": "us-iran-deal", "topic": "war",
+      "p": 40,
+      "ends": "2027-06-30",
+      "en": "The US and Iran sign a ceasefire or first deal",
+      "ar": "توقّع أمريكا وإيران هدنة أو اتفاقًا أوليًا",
+      "rule": "Both governments confirm a signed or formally accepted text.",
+      "rule_ar": "أن تؤكد الحكومتان نصًا موقّعًا أو مقبولًا رسميًا.",
+      "countries": [
+        "USA",
+        "IRN"
+      ],
+      "because": [
+        "interest"
+      ],
+      "before": {
+        "percent": 32,
+        "cases": 10,
+        "of": 31,
+        "en": "Wars between states that had lasted 10 months and were over 6 months later, since 1816",
+        "ar": "حروب بين دول استمرت 10 أشهر وانتهت خلال الأشهر الستة التالية، منذ 1816"
+      },
+      "speed": "news"
+    },
+    {
+      "id": "us-troops-iran", "topic": "war",
+      "p": 7,
+      "ends": "2027-12-31",
+      "en": "Over 5,000 US troops on Iranian soil",
+      "ar": "أكثر من 5,000 جندي أمريكي على أرض إيران",
+      "rule": "The Pentagon or two major news agencies report more than 5,000 at one time.",
+      "rule_ar": "أن يعلن البنتاغون أو وكالتا أنباء كبيرتان وجود أكثر من 5,000 في وقت واحد.",
+      "countries": [
+        "USA",
+        "IRN"
+      ],
+      "because": [
+        "interest"
+      ],
+      "speed": "news"
+    },
+    {
+      "id": "russia-joins", "topic": "war",
+      "p": 2,
+      "ends": "2027-12-31",
+      "en": "Russia openly fights US or Israeli forces for Iran",
+      "ar": "تقاتل روسيا علنًا القوات الأمريكية أو الإسرائيلية دفاعًا عن إيران",
+      "rule": "Moscow confirms it, or two major news agencies report it as fact.",
+      "rule_ar": "أن تؤكده موسكو، أو تنقله وكالتا أنباء كبيرتان على أنه حقيقة.",
+      "countries": [
+        "RUS",
+        "IRN",
+        "USA",
+        "ISR"
+      ],
+      "because": [
+        "vision",
+        "interest"
+      ],
+      "speed": "news"
+    },
+    {
+      "id": "ukraine-ceasefire", "topic": "war",
+      "p": 30,
+      "ends": "2027-12-31",
+      "en": "A Ukraine ceasefire holds for 30 days",
+      "ar": "تصمد هدنة في أوكرانيا 30 يومًا",
+      "rule": "A general ceasefire accepted by both sides, not declared over by either within 30 days.",
+      "rule_ar": "هدنة عامة يقبلها الطرفان، ولا يعلن أي منهما انتهاءها خلال 30 يومًا.",
+      "countries": [
+        "UKR",
+        "RUS"
+      ],
+      "because": [
+        "interest"
+      ],
+      "speed": "news"
+    },
+    {
+      "id": "odesa", "topic": "war",
+      "p": 3,
+      "ends": "2027-12-31",
+      "en": "Russia controls the city of Odesa",
+      "ar": "تسيطر روسيا على مدينة أوديسا",
+      "rule": "The Institute for the Study of War marks most of the city as Russian-held.",
+      "rule_ar": "أن يضع معهد دراسة الحرب معظم المدينة تحت السيطرة الروسية على خريطته.",
+      "countries": [
+        "RUS",
+        "UKR"
+      ],
+      "because": [
+        "vision",
+        "interest"
+      ],
+      "speed": "news"
+    },
+    {
+      "id": "taiwan", "topic": "war",
+      "p": 5,
+      "ends": "2027-12-31",
+      "en": "China blockades or attacks Taiwan",
+      "ar": "تحاصر الصين تايوان أو تهاجمها",
+      "rule": "An announced blockade or quarantine enforced for 7 days, or an armed attack on the main island. Exercises do not count.",
+      "rule_ar": "حصار أو حجر معلن يُفرض 7 أيام، أو هجوم مسلح على الجزيرة الرئيسية. لا تُحتسب المناورات.",
+      "countries": [
+        "CHN",
+        "TWN"
+      ],
+      "because": [
+        "vision",
+        "interest"
+      ],
+      "speed": "news"
+    },
+    {
+      "id": "korea", "topic": "war",
+      "p": 1,
+      "ends": "2027-12-31",
+      "en": "North Korea shells the Seoul region",
+      "ar": "تقصف كوريا الشمالية منطقة سيول",
+      "rule": "South Korea confirms shells or missiles landing in Seoul or Gyeonggi.",
+      "rule_ar": "أن تؤكد كوريا الجنوبية سقوط قذائف أو صواريخ في سيول أو إقليم غيونغي.",
+      "countries": [
+        "PRK",
+        "KOR"
+      ],
+      "because": [
+        "interest"
+      ],
+      "speed": "news"
+    },
+    {
+      "id": "us-draft", "topic": "war",
+      "p": 1,
+      "ends": "2027-12-31",
+      "en": "The US calls up its first draftees",
+      "ar": "تستدعي أمريكا أول المجندين إجباريًا",
+      "rule": "The Selective Service orders inductions. Automatic registration does not count.",
+      "rule_ar": "أن تصدر هيئة الخدمة الانتقائية أوامر تجنيد. لا يُحتسب التسجيل التلقائي.",
+      "countries": [
+        "USA"
+      ],
+      "because": [
+        "interest"
+      ],
+      "speed": "news"
+    },
+    {
+      "id": "third-term", "topic": "power",
+      "p": 1,
+      "ends": "2029-01-20",
+      "en": "Trump begins a third term",
+      "ar": "يبدأ ترامب ولاية ثالثة",
+      "rule": "He holds the office of president after noon on 20 January 2029.",
+      "rule_ar": "أن يشغل منصب الرئيس بعد ظهر 20 يناير 2029.",
+      "countries": [
+        "USA"
+      ],
+      "because": [
+        "vision",
+        "interest"
+      ],
+      "speed": "news"
+    },
+    {
+      "id": "gold-4000", "topic": "money",
+      "p": 25,
+      "ends": "2027-06-30",
+      "en": "Gold closes above $4,000",
+      "ar": "يغلق الذهب فوق 4,000 دولار",
+      "rule": "The game's daily gold price is above 4,000 US dollars an ounce on any day.",
+      "rule_ar": "أن يتجاوز سعر الذهب اليومي في اللعبة 4,000 دولار للأونصة في أي يوم.",
+      "countries": [],
+      "because": [
+        "interest"
+      ],
+      "before": {
+        "percent": 30,
+        "cases": 197,
+        "of": 658,
+        "en": "Months since 1971 after which gold rose at least 13% within six months",
+        "ar": "أشهر منذ 1971 صعد بعدها الذهب 13% على الأقل خلال ستة أشهر"
+      },
+      "speed": "news"
+    },
+    {
+      "id": "brent-75", "topic": "money",
+      "p": 35,
+      "ends": "2027-06-30",
+      "en": "Brent oil falls below $75",
+      "ar": "ينزل نفط برنت تحت 75 دولارًا",
+      "rule": "The EIA daily Brent spot price is below 75 US dollars on any day.",
+      "rule_ar": "أن ينزل سعر برنت الفوري اليومي لدى إدارة معلومات الطاقة الأمريكية تحت 75 دولارًا في أي يوم.",
+      "countries": [],
+      "because": [
+        "interest"
+      ],
+      "before": {
+        "percent": 28,
+        "cases": 133,
+        "of": 469,
+        "en": "Months since 1987 after which oil fell at least 14% within six months",
+        "ar": "أشهر منذ 1987 انخفض بعدها النفط 14% على الأقل خلال ستة أشهر"
+      },
+      "speed": "news"
+    },
+    {
+      "id": "ev-2026", "topic": "tech",
+      "p": 60,
+      "ends": "2027-07-31",
+      "en": "Electric cars were at least 28% of new cars in 2026",
+      "ar": "شكّلت السيارات الكهربائية 28% على الأقل من السيارات الجديدة في 2026",
+      "rule": "World share for 2026 in the IEA Global EV Outlook 2027, plug-in hybrids included. 2025 was 25%.",
+      "rule_ar": "الحصة العالمية لعام 2026 في تقرير وكالة الطاقة الدولية عن السيارات الكهربائية 2027، ومعها الهجينة القابلة للشحن. كانت 25% في 2025.",
+      "countries": [],
+      "because": [
+        "past"
+      ],
+      "speed": "slow"
+    },
+    {
+      "id": "china-houses-2027", "topic": "money",
+      "p": 25,
+      "ends": "2028-03-31",
+      "en": "Chinese houses cost more after inflation in autumn 2027 than in autumn 2026",
+      "ar": "بيوت الصين أغلى بعد التضخم في خريف 2027 مما كانت في خريف 2026",
+      "rule": "BIS real residential property prices, China, index 2010 = 100, 2027-Q3 above 2026-Q3 in the same release.",
+      "rule_ar": "أسعار المساكن الحقيقية في الصين لدى بنك التسويات الدولية (2010 = 100): الربع الثالث من 2027 أعلى من الربع الثالث من 2026 في الإصدار نفسه.",
+      "countries": [
+        "CHN"
+      ],
+      "because": [
+        "past"
+      ],
+      "speed": "slow"
+    },
+    {
+      "id": "ai-china-2027", "topic": "tech",
+      "p": 10,
+      "ends": "2027-12-31",
+      "en": "A Chinese AI model holds the top score",
+      "ar": "نموذج ذكاء اصطناعي صيني يحمل أعلى درجة",
+      "rule": "On any day before the end, the highest Epoch Capabilities Index score belongs to a model of a Chinese organisation.",
+      "rule_ar": "أن تعود أعلى درجة في مؤشر إيبوك للقدرات، في أي يوم قبل النهاية، إلى نموذج من مؤسسة صينية.",
+      "countries": [
+        "CHN",
+        "USA"
+      ],
+      "because": [
+        "past"
+      ],
+      "speed": "slow"
+    },
+    {
+      "id": "oil-use-2030", "topic": "money",
+      "p": 65,
+      "ends": "2031-09-30",
+      "en": "The world uses more oil in 2030 than in 2025",
+      "ar": "يستهلك العالم نفطًا في 2030 أكثر من 2025",
+      "rule": "Oil consumption, World, Energy Institute, both years from the same release.",
+      "rule_ar": "استهلاك العالم من النفط لدى معهد الطاقة، والسنتان من الإصدار نفسه.",
+      "countries": [],
+      "because": [
+        "past"
+      ],
+      "speed": "slow",
+      "before": {
+        "percent": 89,
+        "cases": 50,
+        "of": 56,
+        "en": "Years since 1965 after which the world used more oil five years later",
+        "ar": "سنوات منذ 1965 زاد الاستهلاك العالمي بعدها بخمس سنوات"
+      }
+    },
+    {
+      "id": "us-houses-2031", "topic": "money",
+      "p": 60,
+      "ends": "2031-12-31",
+      "en": "US houses cost more after inflation in mid 2031 than in mid 2026",
+      "ar": "بيوت أمريكا أغلى بعد التضخم في منتصف 2031 مما كانت في منتصف 2026",
+      "rule": "BIS real residential property prices, United States, 2031-Q2 above 2026-Q2 in the same release.",
+      "rule_ar": "أسعار المساكن الحقيقية في الولايات المتحدة لدى بنك التسويات الدولية: الربع الثاني من 2031 أعلى من الربع الثاني من 2026 في الإصدار نفسه.",
+      "countries": [
+        "USA"
+      ],
+      "because": [
+        "past"
+      ],
+      "speed": "slow",
+      "before": {
+        "percent": 72,
+        "cases": 150,
+        "of": 207,
+        "en": "Quarters since 1970 after which US houses cost more five years later, after inflation",
+        "ar": "فصول منذ 1970 كانت بيوت أمريكا بعدها بخمس سنوات أغلى بعد التضخم"
+      }
+    },
+    {
+      "id": "gold-2031", "topic": "money",
+      "p": 50,
+      "ends": "2032-02-28",
+      "en": "Gold buys more in December 2031 than in December 2026",
+      "ar": "يشتري الذهب في ديسمبر 2031 أكثر مما يشتريه في ديسمبر 2026",
+      "rule": "Monthly average in dollars, divided by US consumer prices (CPI-U), December 2031 against December 2026.",
+      "rule_ar": "المتوسط الشهري بالدولار مقسومًا على أسعار المستهلك الأمريكية (CPI-U)، ديسمبر 2031 مقابل ديسمبر 2026.",
+      "countries": [],
+      "because": [
+        "past"
+      ],
+      "speed": "slow",
+      "before": {
+        "percent": 55,
+        "cases": 334,
+        "of": 603,
+        "en": "Months since 1971 after which gold bought more five years later",
+        "ar": "أشهر منذ 1971 اشترى الذهب بعدها بخمس سنوات أكثر"
+      }
+    }
+  ],
+  "experts": [
+    {
+      "who": "Jiang Xueqin",
+      "source": "https://www.youtube.com/watch?v=BTJGr78-zyw",
+      "date": "2026-05-07",
+      "note": "Minutes are from automatic captions. He gave a number only for the world war; the others have none, so they can be judged right or wrong but not scored in percent.",
+      "claims": [
+        {
+          "minute": 42,
+          "says": "The Iran war leads to World War III",
+          "p": "80 to 90"
+        },
+        {
+          "minute": 70,
+          "says": "Trump gets a third term",
+          "matches": "third-term"
+        },
+        {
+          "minute": 77,
+          "says": "A grand bargain between the US and China"
+        },
+        {
+          "minute": 79,
+          "says": "Iran becomes a forever war and the US brings in a draft",
+          "matches": "us-draft"
+        },
+        {
+          "minute": 82,
+          "says": "The world moves towards an AI surveillance state"
+        },
+        {
+          "minute": 85,
+          "says": "Israel achieves the Greater Israel project once America leaves"
+        },
+        {
+          "minute": 87,
+          "says": "NATO and Russia fight for Odesa, and Russia takes it",
+          "matches": "odesa"
+        },
+        {
+          "minute": 89,
+          "says": "Conflict breaks out in East Asia: Taiwan, Malacca or Korea"
+        },
+        {
+          "minute": 116,
+          "says": "Strong chance that the American empire collapses within 5 to 10 years"
+        }
+      ]
+    }
+  ]
+}

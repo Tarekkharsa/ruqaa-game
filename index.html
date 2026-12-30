@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Ruqaa · رقعة</title>
+<meta name="description" content="The world as a board that follows the real news. Look at a country, see what may happen next and why. English and Arabic."><meta property="og:type" content="website"><meta property="og:title" content="Ruqaa · رقعة"><meta property="og:description" content="The world as a board that follows the real news. Look at a country, see what may happen next and why. English and Arabic."><meta property="og:url" content="https://tarekkharsa.github.io/ruqaa-game/"><meta property="og:image" content="https://tarekkharsa.github.io/ruqaa-game/link.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="modulepreload" href="host.js"><link rel="preload" href="ruqaa.wasm" as="fetch" crossorigin><link rel="icon" href="icon.svg"><meta name="theme-color" content="#0d1117">
+<style>html,body{margin:0;height:100%;background:#0d1117;overflow:hidden;overscroll-behavior:none;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}canvas{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;outline:0}#m{position:fixed;inset:0;display:grid;place-items:center;text-align:center;padding:24px;color:#e0b354;font:600 22px/1.5 system-ui}#m button{font:600 16px system-ui;padding:10px 24px;border-radius:10px;border:1px solid #e0b354;background:none;color:#e0b354}</style>
+<canvas id="c" tabindex="0" role="application" aria-label="Ruqaa: the world as a board. رقعة: العالم على رقعة"></canvas><div id="m">Ruqaa · رقعة</div>
+<script type="module">
+import { start } from './host.js'; const q = new URLSearchParams(location.search), size = q.get('size')?.split('x').map(Number), c = document.getElementById('c'), m = document.getElementById('m'), hold = q.has('hold');
+const say = (t) => { m.textContent = t; m.style.display = t ? '' : 'none'; }; let last = 0, going = null, broken = false;
+async function run() { const a = (window.app = await start(c, { size, dpr: q.has('dpr') ? +q.get('dpr') : undefined })); a.run = !hold; say(''); last = performance.now(); going = a; window.__ready = true; return a; }
+// something broke: it says so, and a button loads the page anew
+const broke = (e) => { if (broken) return; broken = true; going = null; console.log('stopped:', e?.stack || e); const ar = document.documentElement.lang === 'ar'; say(ar ? 'حدث خطأ ما' : 'Something went wrong'); const b = document.createElement('button'); b.textContent = ar ? 'إعادة التحميل' : 'Reload'; b.onclick = () => location.reload(); m.append(document.createElement('br'), b); };
+// a picture is made only while something moves: a board that stands still costs nothing
+const tick = (t) => { const a = going; if (a && a.run && !document.hidden) { try { if (a.awake()) a.frame(Math.max(0, t - last) / 1000); const l = a.get(1) > 0 ? 'ar' : 'en'; if (document.documentElement.lang !== l) document.documentElement.lang = l; } catch (e) { broke(e); } } last = t; requestAnimationFrame(tick); };
+addEventListener('error', (e) => { if (e.error instanceof WebAssembly.RuntimeError) broke(e.error); });
+// the picture's memory can be taken away (a phone short of it): everything is set up again
+c.addEventListener('webglcontextlost', (e) => { e.preventDefault(); going = null; say('…'); }); c.addEventListener('webglcontextrestored', () => run().catch(() => location.reload()));
+try { await run(); requestAnimationFrame(tick); } catch (e) { say('Could not start: ' + e.message); console.log(e.stack); window.__ready = 'failed'; }
+</script></html>
