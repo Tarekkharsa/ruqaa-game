@@ -1,0 +1,16 @@
+{
+ "note": "Quick questions on prices. Three a day, always answered over one week, settled by plain code (game/src/world/round.blood). From the last price of the day of the call to the last price of the day 7 days later. up, down: that price; moves: more than `by` percent either way; beats: does better than `other`. Currencies are counted per one dollar, so down means the currency gained. An id is never used again for another question.",
+ "every": "day",
+ "questions": [
+  { "id": "gold-up", "en": "Gold is higher a week later", "ar": "الذهب أعلى بعد أسبوع", "price": "XAU", "test": "up" },
+  { "id": "oil-6", "en": "Oil moves more than 6% in a week, up or down", "ar": "يتحرك النفط أكثر من 6% خلال أسبوع، صعودًا أو هبوطًا", "price": "BRENT", "test": "moves", "by": 6 },
+  { "id": "euro-up", "en": "The euro is stronger against the dollar a week later", "ar": "اليورو أقوى أمام الدولار بعد أسبوع", "price": "EUR", "test": "down" },
+  { "id": "oil-up", "en": "Oil is higher a week later", "ar": "النفط أعلى بعد أسبوع", "price": "BRENT", "test": "up" },
+  { "id": "silver-beats-gold", "en": "Silver does better than gold over a week", "ar": "أداء الفضة أفضل من الذهب خلال أسبوع", "price": "XAG", "test": "beats", "other": "XAU" },
+  { "id": "ruble-down", "en": "The ruble is weaker against the dollar a week later", "ar": "الروبل أضعف أمام الدولار بعد أسبوع", "price": "RUB", "test": "up" },
+  { "id": "shares-up", "en": "US shares are higher a week later", "ar": "الأسهم الأمريكية أعلى بعد أسبوع", "price": "SP500", "test": "up" },
+  { "id": "gold-3", "en": "Gold moves more than 3% in a week, up or down", "ar": "يتحرك الذهب أكثر من 3% خلال أسبوع، صعودًا أو هبوطًا", "price": "XAU", "test": "moves", "by": 3 },
+  { "id": "shekel-up", "en": "The shekel is stronger against the dollar a week later", "ar": "الشيكل أقوى أمام الدولار بعد أسبوع", "price": "ILS", "test": "down" },
+  { "id": "yen-down", "en": "The yen is weaker against the dollar a week later", "ar": "الين أضعف أمام الدولار بعد أسبوع", "price": "JPY", "test": "up" }
+ ]
+}
