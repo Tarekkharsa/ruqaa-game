@@ -120,6 +120,53 @@
       "speed": "news"
     },
     {
+      "id": "iran-pause", "topic": "war",
+      "asked": "2027-01-02",
+      "p": 25,
+      "ends": "2027-01-31",
+      "en": "US and Israeli strikes on Iran stop for 7 days",
+      "ar": "تتوقف الضربات الأمريكية والإسرائيلية على إيران 7 أيام",
+      "rule": "Seven full days in a row, all between 2027-01-03 and 2027-01-31, with no new US or Israeli strike on Iranian soil reported by Washington, by Israel or by two news agencies.",
+      "rule_ar": "سبعة أيام كاملة متتالية، كلها بين 3 و31 يناير 2027، لا تعلن فيها واشنطن أو إسرائيل أو وكالتا أنباء ضربة أمريكية أو إسرائيلية جديدة على أرض إيران.",
+      "guess": {
+        "en": "Trump says there is no time limit and Israel speaks of a long campaign. The first round of this war, in 2026, took more than five weeks to reach a truce. But such attacks can also stop suddenly.",
+        "ar": "يقول ترامب إنه لا حد زمني، وتتحدث إسرائيل عن حملة طويلة. واحتاجت الجولة الأولى من هذه الحرب عام 2026 إلى أكثر من خمسة أسابيع لتصل إلى هدنة. لكن هجمات كهذه قد تتوقف فجأة أيضًا."
+      },
+      "countries": [
+        "USA",
+        "ISR",
+        "IRN"
+      ],
+      "because": [
+        "past",
+        "news"
+      ],
+      "speed": "news"
+    },
+    {
+      "id": "iran-leader", "topic": "power",
+      "asked": "2027-01-02",
+      "p": 50,
+      "ends": "2027-06-30",
+      "en": "Iran has a new supreme leader",
+      "ar": "لإيران مرشد أعلى جديد",
+      "rule": "Iran's Assembly of Experts or Iranian state media name somebody other than Mojtaba Khamenei as supreme leader, after 2027-01-02. A temporary council does not count.",
+      "rule_ar": "أن يسمي مجلس خبراء القيادة أو الإعلام الرسمي الإيراني شخصًا غير مجتبى خامنئي مرشدًا أعلى بعد 2 يناير 2027. لا يُحتسب مجلس مؤقت.",
+      "guess": {
+        "en": "He was a target of the strikes of 1 January. Axios reports that Israel believes he was killed; nobody has confirmed it. If he is dead, a new leader is likely within weeks. If he lives, it is unlikely.",
+        "ar": "كان هدفًا لضربات 1 يناير. ينقل أكسيوس أن إسرائيل تعتقد أنه قُتل، ولم يؤكد ذلك أحد. إن كان قد مات فتسمية مرشد جديد مرجحة خلال أسابيع، وإن كان حيًا فهي غير مرجحة."
+      },
+      "countries": [
+        "IRN",
+        "ISR"
+      ],
+      "because": [
+        "past",
+        "news"
+      ],
+      "speed": "news"
+    },
+    {
       "id": "russia-joins", "topic": "war",
       "p": 2,
       "ends": "2027-12-31",
