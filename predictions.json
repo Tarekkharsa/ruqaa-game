@@ -442,6 +442,38 @@
         "en": "Months since 1971 after which gold bought more five years later",
         "ar": "أشهر منذ 1971 اشترى الذهب بعدها بخمس سنوات أكثر"
       }
+    },
+    {
+      "id": "congress-iran",
+      "topic": "power",
+      "asked": "2027-01-02",
+      "p": 80,
+      "ends": "2027-03-31",
+      "en": "The US Congress votes to end the Iran war",
+      "ar": "يصوّت الكونغرس الأمريكي لإنهاء الحرب على إيران",
+      "rule": "After 2027-01-02 the House and the Senate both pass the same measure (a joint resolution, a concurrent resolution or a bill) that orders an end to US fighting against Iran or bars money for it. A later veto by the president does not change the answer.",
+      "rule_ar": "أن يقرّ مجلسا النواب والشيوخ بعد 2 يناير 2027 النص نفسه (قرارًا مشتركًا أو متزامنًا أو قانونًا) الذي يأمر بإنهاء القتال الأمريكي ضد إيران أو يمنع تمويله. ولا يغيّر نقض الرئيس لاحقًا هذه النتيجة.",
+      "guess": {
+        "en": "From 3 January Democrats hold 56 of 100 seats in the Senate and 260 of 435 in the House, and they promise a vote in the first week. Against it: the Senate may ask for 60 votes, or the fighting may end first. Trump can still veto it, so a yes here does not mean that the war stops.",
+        "ar": "ابتداءً من 3 يناير يملك الديمقراطيون 56 من 100 مقعد في مجلس الشيوخ و260 من 435 في مجلس النواب، ويعدون بالتصويت في الأسبوع الأول. لكن قد يُطلب 60 صوتًا في مجلس الشيوخ، أو ينتهي القتال قبل ذلك. ويستطيع ترامب نقض القرار، لذلك لا تعني \"نعم\" هنا أن الحرب تتوقف."
+      },
+      "countries": [
+        "USA",
+        "IRN"
+      ],
+      "because": [
+        "interest",
+        "past",
+        "news"
+      ],
+      "before": {
+        "percent": 25,
+        "cases": 1,
+        "of": 4,
+        "en": "Measures against the Iran war that the House passed in 2026, and the Senate too. Republicans led both then",
+        "ar": "قرارات ضد حرب إيران أقرّها مجلس النواب عام 2026 وأقرّها مجلس الشيوخ أيضًا، وكان الجمهوريون يقودون المجلسين"
+      },
+      "speed": "news"
     }
   ],
   "experts": [
